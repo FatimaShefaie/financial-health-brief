@@ -1,0 +1,39 @@
+{
+  "cli_version": "0.13.4",
+  "checkpoint_id": "72244389c675",
+  "strategy": "manual-commit",
+  "branch": "codex/challenge-a-second-attempt",
+  "checkpoints_count": 2,
+  "files_touched": null,
+  "sessions": [
+    {
+      "metadata": "/72/244389c675/0/metadata.json",
+      "transcript": "/72/244389c675/0/full.jsonl",
+      "compact_transcript": "/72/244389c675/0/transcript.jsonl",
+      "content_hash": "/72/244389c675/0/content_hash.txt",
+      "prompt": "/72/244389c675/0/prompt.txt"
+    }
+  ],
+  "token_usage": {
+    "input_tokens": 6286,
+    "cache_creation_tokens": 0,
+    "cache_read_tokens": 1364992,
+    "output_tokens": 1879,
+    "api_call_count": 8,
+    "subagent_tokens_complete": true
+  },
+  "redaction": {
+    "replacements": 784,
+    "layers": {
+      "betterleaks": 0,
+      "connection_string": 0,
+      "credential_key": 0,
+      "credential_value": 0,
+      "credentialed_uri": 0,
+      "entropy": 784,
+      "key_context": 0,
+      "provider_token": 0,
+      "shell_stdin": 0
+    }
+  }
+}
