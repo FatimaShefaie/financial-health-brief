@@ -1,6 +1,6 @@
 # Business rules
 
-Source: [Original Work Sim interview export](../../interviews/interview-r62mbg-20261126-1513.md).
+Source: [Original Work Sim interview export](../../interviews/interview-r62mbg-20261126-1628.md).
 
 ## Source roles and owners
 
@@ -38,4 +38,4 @@ The operations owner receives the draft for human review. Put the separated tran
 
 ## Confirmed dates for this brief
 
-The Finance and Operations Manager confirmed **August 11, 2026** as the reporting date and **August 10, 2026** as its prior business day in the [Work Sim follow-up export](../../interviews/interview-r62mbg-20261126-1628.md). These dates match the live verification run. Supply both dates when running the Skill.
+The Finance and Operations Manager confirmed **August 11, 2026** as the reporting date and **August 10, 2026** as its prior business day in the [complete Work Sim export](../../interviews/interview-r62mbg-20261126-1628.md). These dates match the live verification run. Supply both dates when running the Skill.
